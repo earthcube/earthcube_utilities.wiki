@@ -2,5 +2,8 @@ Welcome to the earthcube_utilities wiki!
 
 Functionality of the Earthcube Utilities:
 * [overview]
+
+The [utilities](https://github.com/earthcube/earthcube_utilities/blob/dcm/earthcube_utilities/src/ec) allow for python access to all the functionality that the UI gets from our triplestore, and a few other things for downloading (meta)data, that can be done in NoteBooks like [colab](https://github.com/earthcube/earthcube_utilities/blob/dev/notebook_proxy/templates/sparql.ipynb)
+
 * [modules]
 * [> breakdown](https://github.com/earthcube/earthcube_utilities/blob/dcm/earthcube_utilities/src/ec/breakdown.md)

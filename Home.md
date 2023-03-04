@@ -5,3 +5,6 @@ The [utilities](https://github.com/earthcube/earthcube_utilities/blob/dcm/earthc
 
 * [modules](https://github.com/earthcube/earthcube_utilities/blob/dcm/earthcube_utilities/docs/earthcube_utilties_functionality-rg.md)
 * [> breakdown](../blob/dcm/earthcube_utilities/docs/breakdown.md)
+
+# enhancements
+* [integrate pooch for data downloading ](https://www.fatiando.org/pooch/)
